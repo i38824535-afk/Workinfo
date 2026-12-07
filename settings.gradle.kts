@@ -1,5 +1,3 @@
-# Workinfo
-Advanced Offline Locomotive Maintenance App
 pluginManagement {
     repositories {
         google()
